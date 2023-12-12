@@ -1,0 +1,1131 @@
+[ ] STORY EVENT - New Bark Town Player's House - Receive the PokéGear from Mom
+[ ] STORY EVENT - New Bark Town Player's House - Receive the Phone card for the PokéGear from Mom
+[ ] FLY SPOT - New Bark Town - Unlock New Bark Town fly spot
+[ ] STORY EVENT - New Bark Town Elm's Lab - Choose First Partner
+[ ] ITEM GIFT - New Bark Town Elm's Lab - Receive Potion from aide
+
+[ ] FLY SPOT - Cherrygrove City - Unlock Cherrygrove City fly spot
+[ ] SIDE EVENT - Cherrygrove City - Receive the Map card for the PokéGear from guide man
+
+[ ] STORY EVENT - Route 30 Mr. Pokémon's House - Receive Mystery Egg from Mr. Pokémon
+[ ] STORY EVENT - Route 30 Mr. Pokémon's House - Receive Pokédex from Prof. Oak
+[ ] TRAINER BATTLE - Cherrygrove City - Rival
+
+[ ] STORY EVENT - New Bark Town Elm's Lab - Deliver Mystery Egg to Elm
+[ ] ITEM GIFT - New Bark Town Elm's Lab - Receive Poké Ball (x5) from aide
+
+[ ] SIDE EVENT - New Bark Town Elm's Lab - Show Togepi to Elm
+[ ] ITEM GIFT - New Bark Town Elm's Lab - Receive Everstone from Elm
+
+[ ] FIELD ITEM - Route 29 - Potion
+[ ] ITEM GIFT - Route 29 - [Tuesday] Receive Pink Bow from Tuscany
+
+[ ] ITEM GIFT - Cherrygrove City - Receive Mystic Water from man on islet
+
+[ ] ITEM GIFT - Route 30 House - Receive Berry from guy
+[ ] FIELD ITEM - Route 30 - Antidote
+[ ] TRAINER BATTLE - Route 30 - Youngster Joey
+[ ] TRAINER BATTLE - Route 30 - Youngster Mikey
+[ ] TRAINER BATTLE - Route 30 - Bug Catcher Don
+[ ] HIDDEN ITEM - Route 30 - Potion
+[ ] ITEM GIFT - Route 30 Mr. Pokémon's House - Receive Exp. Share from Mr. Pokémon in exchange for a Red Scale
+
+[ ] TRAINER BATTLE - Route 30 - Youngster Joey (Rematch 1)
+[ ] TRAINER BATTLE - Route 30 - Youngster Joey (Rematch 2)
+[ ] TRAINER BATTLE - Route 30 - Youngster Joey (Rematch 3)
+[ ] TRAINER BATTLE - Route 30 - Youngster Joey (Rematch 4)
+[ ] ITEM GIFT - Route 30 - Receive HP Up from Youngster Joey (Rematch 4)
+
+[ ] FIELD ITEM - Route 31 - Potion
+[ ] TRAINER BATTLE - Route 31 - Bug Catcher Wade
+[ ] FIELD ITEM - Route 31 - Poké Ball
+[ ] ITEM GIFT - Route 31 - Receive TM50 (Nightmare) from Randy's friend
+
+[ ] TRAINER BATTLE - Route 31 - Bug Catcher Wade (Rematch 1)
+[ ] TRAINER BATTLE - Route 31 - Bug Catcher Wade (Rematch 2)
+[ ] TRAINER BATTLE - Route 31 - Bug Catcher Wade (Rematch 3)
+[ ] TRAINER BATTLE - Route 31 - Bug Catcher Wade (Rematch 4)
+
+[ ] FLY SPOT - Violet City - Unlock Violet City fly spot
+[ ] IN-GAME TRADE - Violet City House - Trade Bellsprout for Onix (ROCKY)
+
+[ ] FIELD ITEM - Sprout Tower 1F - Paralyze Heal
+[ ] TRAINER BATTLE - Sprout Tower 1F - Sage Chow
+[ ] TRAINER BATTLE - Sprout Tower 2F - Sage Nico
+[ ] FIELD ITEM - Sprout Tower 2F - X Accuracy
+[ ] TRAINER BATTLE - Sprout Tower 2F - Sage Edmond
+[ ] FIELD ITEM - Sprout Tower 3F - Potion
+[ ] TRAINER BATTLE - Sprout Tower 3F - Sage Jin
+[ ] TRAINER BATTLE - Sprout Tower 3F - Sage Neal
+[ ] TRAINER BATTLE - Sprout Tower 3F - Sage Troy
+[ ] TRAINER BATTLE - Sprout Tower 3F - Sage Li
+[ ] ITEM GIFT - Sprout Tower 3F - Receive HM05 (Flash) from Sage Li
+[ ] FIELD ITEM - Sprout Tower 3F - Escape Rope
+
+[ ] TRAINER BATTLE - Violet City Gym - Bird Keeper Abe
+[ ] TRAINER BATTLE - Violet City Gym - Bird Keeper Rod
+[ ] TRAINER BATTLE - Violet City Gym - Leader Falkner
+[ ] STORY EVENT - Violet City Gym - Earn the Zephyr Badge
+[ ] ITEM GIFT - Violet City Gym - Receive TM31 (Mud Slap) from Leader Falkner
+
+[ ] PKMN GIFT - Violet City Pokémon Center - Receive Togepi Egg from Oak's Aide
+[ ] HIDDEN ITEM - Violet City - Hyper Potion
+[ ] FIELD ITEM - Violet City - Rare Candy
+[ ] FIELD ITEM - Violet City - PP Up
+
+[ ] ITEM GIFT - Route 32 - Receive Miracle Seed from old man after earning Zephyr Badge
+[ ] TRAINER BATTLE - Route 32 - Youngster Albert
+[ ] TRAINER BATTLE - Route 32 - Picnicker Liz
+[ ] ITEM GIFT - Route 32 - Receive TM05 (Roar) from man
+[ ] FIELD ITEM - Route 32 - Repel
+[ ] TRAINER BATTLE - Route 32 - Camper Roland
+[ ] HIDDEN ITEM - Route 32 - Super Potion
+[ ] TRAINER BATTLE - Route 32 - Fisher Henry
+[ ] TRAINER BATTLE - Route 32 - Fisher Justin
+[ ] TRAINER BATTLE - Route 32 - Fisher Ralph
+[ ] FIELD ITEM - Route 32 - Great Ball
+[ ] TRAINER BATTLE - Route 32 - Youngster Gordon
+[ ] HIDDEN ITEM - Route 32 - Great Ball
+[ ] ITEM GIFT - Route 32 Pokémon Center - Receive Old Rod from man
+[ ] TRAINER BATTLE - Route 32 - Bird Keeper Peter
+[ ] ITEM GIFT - Route 32 - Receive Poison Barb from Frieda (Friday)
+
+[ ] TRAINER BATTLE - Route 32 - Picnicker Liz (Rematch 1)
+[ ] TRAINER BATTLE - Route 32 - Picnicker Liz (Rematch 2)
+[ ] TRAINER BATTLE - Route 32 - Picnicker Liz (Rematch 3)
+[ ] TRAINER BATTLE - Route 32 - Picnicker Liz (Rematch 4)
+[ ] TRAINER BATTLE - Route 32 - Fisher Ralph (Rematch 1)
+[ ] TRAINER BATTLE - Route 32 - Fisher Ralph (Rematch 2)
+[ ] TRAINER BATTLE - Route 32 - Fisher Ralph (Rematch 3)
+[ ] TRAINER BATTLE - Route 32 - Fisher Ralph (Rematch 4)
+
+[ ] SIDE EVENT - Ruins of Alph - Unlock Unown spawns
+[ ] SIDE EVENT - Ruins of Alph Research Center - Upgrade Pokédex with Unown Dex mode
+[ ] SIDE EVENT - Ruins of Alph Kabuto Chamber - Solve Kabuto puzzle
+[ ] SIDE EVENT - Ruins of Alph Kabuto Chamber - Open wall in Kabuto puzzle chamber
+[ ] FIELD ITEM - Ruins of Alph Kabuto Chamber - Berry
+[ ] FIELD ITEM - Ruins of Alph Kabuto Chamber - PsnCureBerry
+[ ] FIELD ITEM - Ruins of Alph Kabuto Chamber - Heal Powder
+[ ] FIELD ITEM - Ruins of Alph Kabuto Chamber - Energy Powder
+[ ] SIDE EVENT - Ruins of Alph Aerodactyl Chamber - Solve Aerodactyl puzzle
+[ ] SIDE EVENT - Ruins of Alph Aerodactyl Chamber - Open wall in Aerodactyl puzzle chamber
+[ ] FIELD ITEM - Ruins of Alph Aerodactyl Chamber - GoldBerry
+[ ] FIELD ITEM - Ruins of Alph Aerodactyl Chamber - Moon Stone
+[ ] FIELD ITEM - Ruins of Alph Aerodactyl Chamber - Heal Powder
+[ ] FIELD ITEM - Ruins of Alph Aerodactyl Chamber - Energy Root
+[ ] TRAINER BATTLE - Ruins of Alph - Psychic Nathan
+[ ] SIDE EVENT - Ruins of Alph Ho-Oh Chamber - Solve Ho-Oh puzzle
+[ ] SIDE EVENT - Ruins of Alph Ho-Oh Chamber - Open wall in Ho-Oh puzzle chamber
+[ ] FIELD ITEM - Ruins of Alph Ho-Oh Chamber - GoldBerry
+[ ] FIELD ITEM - Ruins of Alph Ho-Oh Chamber - MysteryBerry
+[ ] FIELD ITEM - Ruins of Alph Ho-Oh Chamber - Revival Herb
+[ ] FIELD ITEM - Ruins of Alph Ho-Oh Chamber - Charcoal
+[ ] SIDE EVENT - Ruins of Alph Omanyte Chamber - Solve Omanyte puzzle
+[ ] SIDE EVENT - Ruins of Alph Omanyte Chamber - Open wall in Omanyte puzzle chamber
+[ ] FIELD ITEM - Ruins of Alph Omanyte Chamber - MysteryBerry
+[ ] FIELD ITEM - Ruins of Alph Omanyte Chamber - Mystic Water
+[ ] FIELD ITEM - Ruins of Alph Omanyte Chamber - Stardust
+[ ] FIELD ITEM - Ruins of Alph Omanyte Chamber - Star Piece
+
+[ ] FIELD ITEM - Union Cave 1F - X Attack
+[ ] TRAINER BATTLE - Union Cave 1F - Hiker Daniel
+[ ] TRAINER BATTLE - Union Cave 1F - Hiker Russell
+[ ] TRAINER BATTLE - Union Cave 1F - Firebreather Bill
+[ ] FIELD ITEM - Union Cave 1F - Great Ball
+[ ] FIELD ITEM - Union Cave 1F - Potion
+[ ] TRAINER BATTLE - Union Cave 1F - PokéManiac Larry
+[ ] TRAINER BATTLE - Union Cave 1F - Firebreather Ray
+[ ] FIELD ITEM - Union Cave 1F - Awakening
+[ ] FIELD ITEM - Union Cave B1F - TM39 (Swift)
+[ ] FIELD ITEM - Union Cave B1F - X Defense
+[ ] TRAINER BATTLE - Union Cave B1F - Hiker Leonard
+[ ] TRAINER BATTLE - Union Cave B1F - Hiker Phillip
+[ ] TRAINER BATTLE - Union Cave B1F - PokéManiac Andrew
+[ ] TRAINER BATTLE - Union Cave B1F - PokéManiac Calvin
+[ ] FIELD ITEM - Union Cave B2F - Elixer
+[ ] TRAINER BATTLE - Union Cave B2F - Cooltrainer♂ Nick
+[ ] FIELD ITEM - Union Cave B2F - Hyper Potion
+[ ] TRAINER BATTLE - Union Cave B2F - Cooltrainer♀ Gwen
+[ ] TRAINER BATTLE - Union Cave B2F - Cooltrainer♀ Emma
+
+[ ] TRAINER BATTLE - Route 33 - Hiker Anthony
+[ ] TRAINER BATTLE - Route 33 - Hiker Anthony (Rematch 1)
+[ ] TRAINER BATTLE - Route 33 - Hiker Anthony (Rematch 2)
+[ ] TRAINER BATTLE - Route 33 - Hiker Anthony (Rematch 3)
+[ ] TRAINER BATTLE - Route 33 - Hiker Anthony (Rematch 4)
+
+[ ] FLY SPOT - Azalea Town - Unlock Azalea Town fly spot
+[ ] HIDDEN ITEM - Azalea Town - Full Heal
+
+[ ] TRAINER BATTLE - Slowpoke Well B1F - Team Rocket Grunt
+[ ] TRAINER BATTLE - Slowpoke Well B1F - Team Rocket Grunt
+[ ] FIELD ITEM - Slowpoke Well B1F - Super Potion
+[ ] TRAINER BATTLE - Slowpoke Well B1F - Team Rocket Grunt
+[ ] TRAINER BATTLE - Slowpoke Well B1F - Team Rocket Grunt
+[ ] STORY EVENT - Slowpoke Well - Clear Team Rocket in Slowpoke Well event
+[ ] ITEM GIFT - Slowpoke Well B2F - Receive King's Rock from man
+[ ] FIELD ITEM - Slowpoke Well B2F - TM18 (Rain Dance)
+
+[ ] ITEM GIFT - Azalea Town Kurt's House - Receive Lure Ball from Kurt
+[ ] TRAINER BATTLE - Azalea Town Gym - Twins Amy & May
+[ ] TRAINER BATTLE - Azalea Town Gym - Bug Catcher Al
+[ ] TRAINER BATTLE - Azalea Town Gym - Bug Catcher Josh
+[ ] TRAINER BATTLE - Azalea Town Gym - Bug Catcher Benny
+[ ] TRAINER BATTLE - Azalea Town Gym - Leader Bugsy
+[ ] STORY EVENT - Azalea Town Gym - Earn the Hive Badge
+[ ] ITEM GIFT - Azalea Town Gym - Receive TM49 (Fury Cutter) from Leader Bugsy
+[ ] TRAINER BATTLE - Azalea Town - Rival
+[ ] ITEM GIFT - Azalea Town House - Receive Charcoal from charcoal maker's assistant
+
+[ ] FIELD ITEM - Ilex Forest - Revive
+[ ] STORY EVENT - Ilex Forest - Herd the Farfetch'd
+[ ] ITEM GIFT - Ilex Forest - Receive HM01 (Cut) from guy
+[ ] HIDDEN ITEM - Ilex Forest - Full Heal
+[ ] FIELD ITEM - Ilex Forest - X Attack
+[ ] FIELD ITEM - Ilex Forest - Antidote
+[ ] HIDDEN ITEM - Ilex Forest - Super Potion
+[ ] ITEM GIFT - Ilex Forest - Receive TM02 (Headbutt) from man
+[ ] FIELD ITEM - Ilex Forest - Ether
+[ ] TRAINER BATTLE - Ilex Forest - Bug Catcher Wayne
+[ ] HIDDEN ITEM - Ilex Forest - Ether
+
+[ ] ITEM GIFT - Route 34 Gate - Receive TM12 (Sweet Scent) from woman
+[ ] TRAINER BATTLE - Route 34 - Youngster Samuel
+[ ] TRAINER BATTLE - Route 34 - Pokéfan♂ Brandon
+[ ] TRAINER BATTLE - Route 34 - Picnicker Gina
+[ ] TRAINER BATTLE - Route 34 - Youngster Ian
+[ ] PKMN GIFT - Route 34 Day Care - Receive Odd Egg from Day Care Man
+[ ] HIDDEN ITEM - Route 34 - Super Potion
+[ ] TRAINER BATTLE - Route 34 - [Night] Officer Keith
+[ ] TRAINER BATTLE - Route 34 - Camper Todd
+[ ] FIELD ITEM - Route 34 - Nugget
+[ ] HIDDEN ITEM - Route 34 - Rare Candy
+[ ] TRAINER BATTLE - Route 34 - Cooltrainer♀ Irene
+[ ] TRAINER BATTLE - Route 34 - Cooltrainer♀ Jenn
+[ ] TRAINER BATTLE - Route 34 - Cooltrainer♀ Kate
+[ ] ITEM GIFT - Route 34 - Receive Soft Sand from Kate
+[ ] ITEM GIFT - Route 34 - Receive Leaf Stone from Picnicker Gina after a phone call
+
+[ ] TRAINER BATTLE - Route 34 - Picnicker Gina (Rematch 1)
+[ ] TRAINER BATTLE - Route 34 - Picnicker Gina (Rematch 2)
+[ ] TRAINER BATTLE - Route 34 - Picnicker Gina (Rematch 3)
+[ ] TRAINER BATTLE - Route 34 - Picnicker Gina (Rematch 4)
+[ ] TRAINER BATTLE - Route 34 - Camper Todd (Rematch 1)
+[ ] TRAINER BATTLE - Route 34 - Camper Todd (Rematch 2)
+[ ] TRAINER BATTLE - Route 34 - Camper Todd (Rematch 3)
+[ ] TRAINER BATTLE - Route 34 - Camper Todd (Rematch 4)
+
+[ ] FLY SPOT - Goldenrod City - Unlock Goldenrod City fly spot
+[ ] ITEM GIFT - Goldenrod City Bike Shop - Receive Bicycle from shop owner
+[ ] SIDE EVENT - Goldenrod Radio Tower 1F - Receive the Radio card for the PokéGear from woman
+[ ] SIDE EVENT - Goldenrod Radio Tower 2F - Receive Blue Card from Buena
+[ ] IN-GAME TRADE - Goldenrod Department Store 5F - Trade Abra for Machop (MUSCLE)
+[ ] SIDE EVENT - Goldenrod Department Store 5F - Unlock Mystery Gift feature
+[ ] FIELD ITEM - Goldenrod Department Store B1F - Ultra Ball
+[ ] FIELD ITEM - Goldenrod Department Store B1F - Burn Heal
+[ ] FIELD ITEM - Goldenrod Department Store B1F - Ether
+[ ] FIELD ITEM - Goldenrod Department Store B1F - Amulet Coin
+
+[ ] TRAINER BATTLE - Goldenrod City Gym - Beauty Victoria
+[ ] TRAINER BATTLE - Goldenrod City Gym - Beauty Samantha
+[ ] TRAINER BATTLE - Goldenrod City Gym - Lass Carrie
+[ ] TRAINER BATTLE - Goldenrod City Gym - Lass Bridget
+[ ] TRAINER BATTLE - Goldenrod City Gym - Leader Whitney
+[ ] STORY EVENT - Goldenrod City Gym - Earn the Plain Badge
+[ ] ITEM GIFT - Goldenrod City Gym - Receive TM45 (Attract) from Leader Whitney
+
+[ ] ITEM GIFT - Goldenrod City Flower Shop - Receive Squirt Bottle from girl
+[ ] PKMN GIFT - Goldenrod City Bill's House - Receive Eevee from Bill
+[ ] SPECIAL ITEM - Goldenrod City Poké Center - Receive the GS Ball from woman
+
+[ ] PKMN GIFT - Route 35 South Gate - Receive Spearow (KENYA) from Randy
+[ ] TRAINER BATTLE - Route 35 - Picnicker Kim
+[ ] TRAINER BATTLE - Route 35 - Camper Elliot
+[ ] TRAINER BATTLE - Route 35 - Picnicker Brooke
+[ ] TRAINER BATTLE - Route 35 - Camper Ivan
+[ ] TRAINER BATTLE - Route 35 - Firebreather Walt
+[ ] TRAINER BATTLE - Route 35 - Juggler Irwin
+[ ] TRAINER BATTLE - Route 35 - [Night] Officer Dirk
+[ ] TRAINER BATTLE - Route 35 - Bug Catcher Arnie
+[ ] TRAINER BATTLE - Route 35 - Bird Keeper Bryan
+[ ] FIELD ITEM - Route 35 - TM04 (Rollout)
+[ ] ITEM GIFT - Route 35 South Gate - Receive HP Up from Randy
+
+[ ] TRAINER BATTLE - Route 35 - Bug Catcher Arnie (Rematch 1)
+[ ] TRAINER BATTLE - Route 35 - Bug Catcher Arnie (Rematch 2)
+[ ] TRAINER BATTLE - Route 35 - Bug Catcher Arnie (Rematch 3)
+[ ] TRAINER BATTLE - Route 35 - Bug Catcher Arnie (Rematch 4)
+
+[ ] ITEM GIFT - National Park - Receive Quick Claw from woman
+[ ] TRAINER BATTLE - National Park - Pokéfan♀ Beverly
+[ ] TRAINER BATTLE - National Park - Schoolboy Jack
+[ ] TRAINER BATTLE - National Park - Pokéfan♂ William
+[ ] TRAINER BATTLE - National Park - Lass Krise
+[ ] FIELD ITEM - National Park - Paralyze Heal
+[ ] FIELD ITEM - National Park - TM28 (Dig)
+[ ] HIDDEN ITEM - National Park - Full Heal
+
+[ ] TRAINER BATTLE - National Park - Schoolboy Jack (Rematch 1)
+[ ] TRAINER BATTLE - National Park - Schoolboy Jack (Rematch 2)
+[ ] TRAINER BATTLE - National Park - Schoolboy Jack (Rematch 3)
+[ ] TRAINER BATTLE - National Park - Schoolboy Jack (Rematch 4)
+
+[ ] TRAINER BATTLE - Route 36 - Psychic Mark
+[ ] TRAINER BATTLE - Route 36 - Schoolboy Alan
+[ ] STATIC ENCOUNTER - Route 36 - Capture/Defeat Sudowoodo
+[ ] ITEM GIFT - Route 36 - Receive TM08 (Rock Smash) from man
+[ ] ITEM GIFT - Route 36 - Receive Hard Stone from Arthur (Thursday)
+[ ] ITEM GIFT - Route 36 - Receive Fire Stone from Schoolboy Alan after a phone call
+
+[ ] TRAINER BATTLE - Route 36 - Schoolboy Alan (Rematch 1)
+[ ] TRAINER BATTLE - Route 36 - Schoolboy Alan (Rematch 2)
+[ ] TRAINER BATTLE - Route 36 - Schoolboy Alan (Rematch 3)
+[ ] TRAINER BATTLE - Route 36 - Schoolboy Alan (Rematch 4)
+
+[ ] TRAINER BATTLE - Route 37 - Twins Ann & Anne
+[ ] TRAINER BATTLE - Route 37 - Psychic Greg
+[ ] HIDDEN ITEM - Route 37 - Ether
+[ ] ITEM GIFT - Route 37 - Receive Magnet from Sunny (Sunday)
+
+[ ] FLY SPOT - Ecruteak City - Unlock Ecruteak City fly spot
+[ ] ITEM GIFT - Ecruteak City House - Receive Itemfinder from guy
+[ ] HIDDEN ITEM - Ecruteak City - Hyper Potion
+[ ] SIDE EVENT - Ecruteak City Poké Center - Unlock the Time Capsule feature
+
+[ ] HIDDEN ITEM - Burned Tower 1F - Ultra Ball
+[ ] FIELD ITEM - Burned Tower 1F - HP Up
+[ ] TRAINER BATTLE - Burned Tower 1F - Rival
+[ ] HIDDEN ITEM - Burned Tower 1F - Ether
+[ ] STORY EVENT - Burned Tower B1F - Release the Beasts
+[ ] FIELD ITEM - Burned Tower B1F - TM20 (Endure)
+
+[ ] TRAINER BATTLE - Ecruteak City Gym - Sage Ping
+[ ] TRAINER BATTLE - Ecruteak City Gym - Medium Grace
+[ ] TRAINER BATTLE - Ecruteak City Gym - Sage Jeffrey
+[ ] TRAINER BATTLE - Ecruteak City Gym - Medium Martha
+[ ] TRAINER BATTLE - Ecruteak City Gym - Leader Morty
+[ ] STORY EVENT - Ecruteak City Gym - Earn the Fog Badge
+[ ] ITEM GIFT - Ecruteak City Gym - Receive TM30 (Shadow Ball) from Leader Morty
+
+[ ] TRAINER BATTLE - Ecruteak City Dance Theater - Kimono Girl Naoko
+[ ] TRAINER BATTLE - Ecruteak City Dance Theater - Kimono Girl Sayo
+[ ] TRAINER BATTLE - Ecruteak City Dance Theater - Kimono Girl Zuki
+[ ] TRAINER BATTLE - Ecruteak City Dance Theater - Kimono Girl Kuni
+[ ] TRAINER BATTLE - Ecruteak City Dance Theater - Kimono Girl Miki
+[ ] ITEM GIFT - Ecruteak City Dance Theater - Receive HM03 (Surf) from old man
+
+[ ] TRAINER BATTLE - Route 38 - Beauty Valerie
+[ ] TRAINER BATTLE - Route 38 - Bird Keeper Toby
+[ ] TRAINER BATTLE - Route 38 - Sailor Harry
+[ ] TRAINER BATTLE - Route 38 - Lass Dana
+[ ] TRAINER BATTLE - Route 38 - Schoolboy Chad
+[ ] TRAINER BATTLE - Route 38 - Beauty Olivia
+[ ] ITEM GIFT - Route 38 - Receive Thunder Stone from Lass Dana after a phone call
+
+[ ] TRAINER BATTLE - Route 38 - Lass Dana (Rematch 1)
+[ ] TRAINER BATTLE - Route 38 - Lass Dana (Rematch 2)
+[ ] TRAINER BATTLE - Route 38 - Lass Dana (Rematch 3)
+[ ] TRAINER BATTLE - Route 38 - Lass Dana (Rematch 4)
+[ ] TRAINER BATTLE - Route 38 - Schoolboy Chad (Rematch 1)
+[ ] TRAINER BATTLE - Route 38 - Schoolboy Chad (Rematch 2)
+[ ] TRAINER BATTLE - Route 38 - Schoolboy Chad (Rematch 3)
+[ ] TRAINER BATTLE - Route 38 - Schoolboy Chad (Rematch 4)
+
+[ ] TRAINER BATTLE - Route 39 - Psychic Norman
+[ ] HIDDEN ITEM - Route 39 - Nugget
+[ ] SIDE EVENT - Route 39 Moomoo Farm - Heal Moomoo with Berries
+[ ] ITEM GIFT - Route 39 Moomoo Farm - Receive TM13 (Snore) from farm's owner
+[ ] TRAINER BATTLE - Route 39 - Pokéfan♀ Ruth
+[ ] TRAINER BATTLE - Route 39 - Pokéfan♂ Derek
+[ ] TRAINER BATTLE - Route 39 - Sailor Eugene
+[ ] TRAINER BATTLE - Route 39 - [Night] Pokéfan♀ Jaime
+
+[ ] FLY SPOT - Olivine City - Unlock Olivine City fly spot
+[ ] ITEM GIFT - Olivine City House - Receive Good Rod from sailor
+[ ] IN-GAME TRADE - Olivine City House - Trade Krabby for Voltorb (VOLTY)
+[ ] ITEM GIFT - Olivine City House - Receive HM04 (Strength) from man
+[ ] HIDDEN ITEM - Olivine City Harbor - Protein
+
+[ ] TRAINER BATTLE - Olivine Lighthouse 2F - Gentleman Alfred
+[ ] TRAINER BATTLE - Olivine Lighthouse 2F - Sailor Huey
+[ ] TRAINER BATTLE - Olivine Lighthouse 3F - Bird Keeper Theo
+[ ] TRAINER BATTLE - Olivine Lighthouse 3F - Gentleman Preston
+[ ] TRAINER BATTLE - Olivine Lighthouse 3F - Sailor Terrell
+[ ] FIELD ITEM - Olivine Lighthouse 3F - Ether
+[ ] TRAINER BATTLE - Olivine Lighthouse 4F - Sailor Kent
+[ ] TRAINER BATTLE - Olivine Lighthouse 4F - Lass Connie
+[ ] FIELD ITEM - Olivine Lighthouse 5F - TM34 (Swagger)
+[ ] HIDDEN ITEM - Olivine Lighthouse 5F - Hyper Potion
+[ ] TRAINER BATTLE - Olivine Lighthouse 5F - Bird Keeper Denis
+[ ] FIELD ITEM - Olivine Lighthouse 5F - Rare Candy
+[ ] TRAINER BATTLE - Olivine Lighthouse 5F - Sailor Ernest
+[ ] FIELD ITEM - Olivine Lighthouse 5F - Super Repel
+[ ] FIELD ITEM - Olivine Lighthouse 6F - Super Potion
+[ ] STORY EVENT - Olivine Lighthouse 6F - Bring Secret Medicine to Jasmine and cure Amphy
+
+[ ] TRAINER BATTLE - Olivine Lighthouse 2F - Sailor Huey (Rematch 1)
+[ ] TRAINER BATTLE - Olivine Lighthouse 2F - Sailor Huey (Rematch 2)
+[ ] TRAINER BATTLE - Olivine Lighthouse 2F - Sailor Huey (Rematch 3)
+[ ] ITEM GIFT - Olivine Lighthouse 2F - Receive Protein from Sailor Huey (Rematch 3)
+
+[ ] HIDDEN ITEM - Route 40 - Hyper Potion
+[ ] TRAINER BATTLE - Route 40 - Swimmer♂ Simon
+[ ] TRAINER BATTLE - Route 40 - Swimmer♀ Elaine
+[ ] TRAINER BATTLE - Route 40 - Swimmer♀ Paula
+[ ] TRAINER BATTLE - Route 40 - Swimmer♂ Randall
+[ ] ITEM GIFT - Route 40 - Receive Sharp Beak from Monica (Monday)
+
+[ ] TRAINER BATTLE - Route 41 - Swimmer♂ Charlie
+[ ] TRAINER BATTLE - Route 41 - Swimmer♀ Kaylee
+[ ] TRAINER BATTLE - Route 41 - Swimmer♀ Wendy
+[ ] TRAINER BATTLE - Route 41 - Swimmer♂ Mathew
+[ ] TRAINER BATTLE - Route 41 - Swimmer♀ Kara
+[ ] TRAINER BATTLE - Route 41 - Swimmer♂ George
+[ ] TRAINER BATTLE - Route 41 - Swimmer♀ Susie
+[ ] TRAINER BATTLE - Route 41 - Swimmer♂ Berke
+[ ] TRAINER BATTLE - Route 41 - Swimmer♀ Denise
+[ ] TRAINER BATTLE - Route 41 - Swimmer♂ Kirk
+[ ] HIDDEN ITEM - Route 41 - Max Ether
+
+[ ] FLY SPOT - Cianwood City - Unlock Cianwood City fly spot
+[ ] ITEM GIFT - Cianwood City Pharmacy - Receive Secret Potion
+[ ] PKMN GIFT - Cianwood City Mania's House - Receive Shuckle (SHUCKIE) from Mania
+[ ] HIDDEN ITEM - Cianwood City - Max Ether
+[ ] HIDDEN ITEM - Cianwood City - Revive
+[ ] TRAINER BATTLE - Cianwood City - Mysticalman Eusine
+
+[ ] TRAINER BATTLE - Cianwood City Gym - Blackbelt Yoshi
+[ ] TRAINER BATTLE - Cianwood City Gym - Blackbelt Lao
+[ ] TRAINER BATTLE - Cianwood City Gym - Blackbelt Nob
+[ ] TRAINER BATTLE - Cianwood City Gym - Blackbelt Lung
+[ ] TRAINER BATTLE - Cianwood City Gym - Leader Chuck
+[ ] STORY EVENT - Cianwood City Gym - Earn the Storm Badge
+[ ] ITEM GIFT - Cianwood City Gym - Receive TM01 (Dynamic Punch) from Leader Chuck
+
+[ ] ITEM GIFT - Cianwood City - Receive HM02 (Fly) from woman
+[ ] SIDE EVENT - Cianwood City Mania's House - Bring SHUCKIE back to Mania
+
+[ ] TRAINER BATTLE - Olivine City Gym - Leader Jasmine
+[ ] STORY EVENT - Olivine City Gym - Earn the Mineral Badge
+[ ] ITEM GIFT - Olivine City Gym - Receive TM23 (Iron Tail) from Leader Jasmine
+
+[ ] FIELD ITEM - Route 42 - Ultra Ball
+[ ] HIDDEN ITEM - Route 42 - Max Potion
+[ ] FIELD ITEM - Route 42 - Super Potion
+[ ] TRAINER BATTLE - Route 42 - Fisher Tully
+[ ] TRAINER BATTLE - Route 42 - PokéManiac Shane
+[ ] TRAINER BATTLE - Route 42 - Hiker Benjamin
+[ ] ITEM GIFT - Route 42 - Receive Water Stone from Fisher Tully after a phone call
+
+[ ] TRAINER BATTLE - Route 42 - Fisher Tully (Rematch 1)
+[ ] TRAINER BATTLE - Route 42 - Fisher Tully (Rematch 2)
+[ ] TRAINER BATTLE - Route 42 - Fisher Tully (Rematch 3)
+
+[ ] FIELD ITEM - Mt. Mortar 1F Outside - Ether
+[ ] FIELD ITEM - Mt. Mortar 1F Outside - Revive
+[ ] HIDDEN ITEM - Mt. Mortar 1F Outside - Hyper Potion
+[ ] TRAINER BATTLE - Mt. Mortar 1F Inside - PokéManiac Miller
+[ ] FIELD ITEM - Mt. Mortar 1F Inside - Hyper Potion
+[ ] FIELD ITEM - Mt. Mortar 1F Inside - Ultra Ball
+[ ] FIELD ITEM - Mt. Mortar 1F Inside - Nugget
+[ ] FIELD ITEM - Mt. Mortar 1F Inside - Escape Rope
+[ ] TRAINER BATTLE - Mt. Mortar 1F Inside - Super Nerd Markus
+[ ] FIELD ITEM - Mt. Mortar 1F Inside - Iron
+[ ] HIDDEN ITEM - Mt. Mortar 1F Inside - Max Repel
+[ ] FIELD ITEM - Mt. Mortar 1F Inside - Max Potion
+[ ] FIELD ITEM - Mt. Mortar 1F Inside - Max Revive
+[ ] TRAINER BATTLE - Mt. Mortar 2F Inside - Super Nerd Hugh
+[ ] FIELD ITEM - Mt. Mortar 2F Inside - Rare Candy
+[ ] FIELD ITEM - Mt. Mortar 2F Inside - Max Potion
+[ ] FIELD ITEM - Mt. Mortar 2F Inside - TM40 (Defense Curl)
+[ ] FIELD ITEM - Mt. Mortar 2F Inside - Escape Rope
+[ ] HIDDEN ITEM - Mt. Mortar 2F Inside - Full Restore
+[ ] FIELD ITEM - Mt. Mortar 2F Inside - Dragon Scale
+[ ] FIELD ITEM - Mt. Mortar 2F Inside - Elixer
+[ ] FIELD ITEM - Mt. Mortar B1F - Full Restore
+[ ] FIELD ITEM - Mt. Mortar B1F - Hyper Potion
+[ ] FIELD ITEM - Mt. Mortar B1F - Max Ether
+[ ] FIELD ITEM - Mt. Mortar B1F - PP Up
+[ ] FIELD ITEM - Mt. Mortar B1F - Carbos
+[ ] HIDDEN ITEM - Mt. Mortar B1F - Max Revive
+[ ] TRAINER BATTLE - Mt. Mortar B1F - Blackbelt Kiyo
+[ ] PKMN GIFT - Mt. Mortar B1F - Receive Tyrogue from Karate King
+
+[ ] FLY SPOT - Mahogany Town - Unlock Mahogany Town fly spot
+
+[ ] TRAINER BATTLE - Route 43 - Camper Spencer
+[ ] TRAINER BATTLE - Route 43 - Picnicker Tiffany
+[ ] TRAINER BATTLE - Route 43 - Fisher Marvin
+[ ] FIELD ITEM - Route 43 - Max Ether
+[ ] TRAINER BATTLE - Route 43 - PokéManiac Brent
+[ ] TRAINER BATTLE - Route 43 - PokéManiac Ron
+[ ] TRAINER BATTLE - Route 43 - PokéManiac Ben
+[ ] ITEM GIFT - Route 43 - Receive TM36 (Sludge Bomb) from guard
+[ ] ITEM GIFT - Route 43 - Receive Pink Bow from Picnicker Tiffany after a phone call
+
+[ ] TRAINER BATTLE - Route 43 - Picnicker Tiffany (Rematch 1)
+[ ] TRAINER BATTLE - Route 43 - Picnicker Tiffany (Rematch 2)
+[ ] TRAINER BATTLE - Route 43 - Picnicker Tiffany (Rematch 3)
+[ ] TRAINER BATTLE - Route 43 - PokéManiac Brent (Rematch 1)
+[ ] TRAINER BATTLE - Route 43 - PokéManiac Brent (Rematch 2)
+[ ] TRAINER BATTLE - Route 43 - PokéManiac Brent (Rematch 3)
+
+[ ] FLY SPOT - Lake of Rage - Unlock Lake of Rage fly spot
+[ ] HIDDEN ITEM - Lake of Rage - Full Restore
+[ ] HIDDEN ITEM - Lake of Rage - Rare Candy
+[ ] FIELD ITEM - Lake of Rage - Elixer
+[ ] FIELD ITEM - Lake of Rage - TM43 (Detect)
+[ ] ITEM GIFT - Lake of Rage Northwestern House - Receive TM10 (Hidden Power) from man
+[ ] HIDDEN ITEM - Lake of Rage - Max Potion
+[ ] STATIC ENCOUNTER - Lake of Rage - Capture/Defeat Red Gyarados
+[ ] TRAINER BATTLE - Lake of Rage - Fisher Raymond
+[ ] TRAINER BATTLE - Lake of Rage - Fisher Andre
+[ ] TRAINER BATTLE - Lake of Rage - Cooltrainer♀ Lois
+[ ] TRAINER BATTLE - Lake of Rage - Cooltrainer♂ Aaron
+[ ] ITEM GIFT - Lake of Rage - Receive Blackbelt from Wesley (Wednesday)
+
+[ ] TRAINER BATTLE - Team Rocket HQ B1F - [Missable] Team Rocket Grunt
+[ ] TRAINER BATTLE - Team Rocket HQ B1F - [Missable] Scientist Jed
+[ ] FIELD ITEM - Team Rocket HQ B1F - Guard Spec.
+[ ] FIELD ITEM - Team Rocket HQ B1F - Hyper Potion
+[ ] FIELD ITEM - Team Rocket HQ B1F - Nugget
+[ ] HIDDEN ITEM - Team Rocket HQ B1F - Revive
+[ ] TRAINER BATTLE - Team Rocket HQ B2F - Team Rocket Grunt
+[ ] TRAINER BATTLE - Team Rocket HQ B2F - [Missable] Team Rocket Grunt
+[ ] HIDDEN ITEM - Team Rocket HQ B2F - Full Heal
+[ ] TRAINER BATTLE - Team Rocket HQ B2F - [Missable] Team Rocket Grunt
+[ ] FIELD ITEM - Team Rocket HQ B2F - TM46 (Thief)
+[ ] TRAINER BATTLE - Team Rocket HQ B2F - Team Rocket Executive (Ariana)
+[ ] STATIC ENCOUNTER - Team Rocket HQ B2F - Capture/Defeat Electrode
+[ ] STATIC ENCOUNTER - Team Rocket HQ B2F - Capture/Defeat Electrode
+[ ] STATIC ENCOUNTER - Team Rocket HQ B2F - Capture/Defeat Electrode
+[ ] ITEM GIFT - Team Rocket HQ B2F - Receive HM06 (Whirlpool) from Lance
+[ ] TRAINER BATTLE - Team Rocket HQ B3F - [Missable] Scientist Ross
+[ ] TRAINER BATTLE - Team Rocket HQ B3F - Team Rocket Grunt
+[ ] TRAINER BATTLE - Team Rocket HQ B3F - [Missable] Scientist Mitch
+[ ] TRAINER BATTLE - Team Rocket HQ B3F - Team Rocket Grunt
+[ ] FIELD ITEM - Team Rocket HQ B3F - X Special
+[ ] FIELD ITEM - Team Rocket HQ B3F - Protein
+[ ] FIELD ITEM - Team Rocket HQ B3F - Ice Heal
+[ ] FIELD ITEM - Team Rocket HQ B3F - Full Heal
+[ ] FIELD ITEM - Team Rocket HQ B3F - Ultra Ball
+[ ] TRAINER BATTLE - Team Rocket HQ B3F - Team Rocket Executive (Petrel)
+[ ] STORY EVENT - Team Rocket HQ - Clear Team Rocket weird radio transmission event
+
+[ ] TRAINER BATTLE - Mahogany Town Gym - Boarder Ronald
+[ ] TRAINER BATTLE - Mahogany Town Gym - Skier Clarissa
+[ ] TRAINER BATTLE - Mahogany Town Gym - Boarder Brad
+[ ] TRAINER BATTLE - Mahogany Town Gym - Skier Roxanne
+[ ] TRAINER BATTLE - Mahogany Town Gym - Boarder Douglas
+[ ] TRAINER BATTLE - Mahogany Town Gym - Leader Pryce
+[ ] STORY EVENT - Mahogany Town Gym - Earn the Glacier Badge
+[ ] ITEM GIFT - Mahogany Town Gym - Receive TM16 (Icy Wind) from Leader Pryce
+
+[ ] TRAINER BATTLE - Route 44 - Psychic Phil
+[ ] FIELD ITEM - Route 44 - Max Repel
+[ ] TRAINER BATTLE - Route 44 - Fisher Edgar
+[ ] TRAINER BATTLE - Route 44 - Cooltrainer♀ Cybil
+[ ] TRAINER BATTLE - Route 44 - Cooltrainer♂ Allen
+[ ] FIELD ITEM - Route 44 - Max Revive
+[ ] HIDDEN ITEM - Route 44 - Elixer
+[ ] TRAINER BATTLE - Route 44 - Fisher Wilton
+[ ] TRAINER BATTLE - Route 44 - PokéManiac Zach
+[ ] FIELD ITEM - Route 44 - Ultra Ball
+[ ] TRAINER BATTLE - Route 44 - Bird Keeper Vance
+
+[ ] TRAINER BATTLE - Route 44 - Fisher Wilton (Rematch 1)
+[ ] TRAINER BATTLE - Route 44 - Fisher Wilton (Rematch 2)
+[ ] TRAINER BATTLE - Route 44 - Bird Keeper Vance (Rematch 1)
+[ ] TRAINER BATTLE - Route 44 - Bird Keeper Vance (Rematch 2)
+[ ] ITEM GIFT - Route 44 - Receive Carbos from Bird Keeper Vance (Rematch 2)
+
+[ ] FIELD ITEM - Ice Path 1F - HM07 (Waterfall)
+[ ] FIELD ITEM - Ice Path 1F - Protein
+[ ] FIELD ITEM - Ice Path 1F - PP Up
+[ ] HIDDEN ITEM - Ice Path B1F - Max Potion
+[ ] FIELD ITEM - Ice Path B1F - Iron
+[ ] FIELD ITEM - Ice Path B1F - Max Potion
+[ ] HIDDEN ITEM - Ice Path B2F - Carbos
+[ ] FIELD ITEM - Ice Path B2F - Full Heal
+[ ] HIDDEN ITEM - Ice Path B2F - Ice Heal
+[ ] FIELD ITEM - Ice Path B2F - TM44 (Rest)
+[ ] FIELD ITEM - Ice Path B3F - Never-Melt Ice
+
+[ ] FLY SPOT - Blackthorn City - Unlock Blackthorn City fly spot
+[ ] IN-GAME TRADE - Blackthorn City House - Trade Dragonair♀ for Dodrio (DORIS)
+[ ] ITEM GIFT - Blackthorn City - Receive Spell Tag from Santos (Saturday)
+
+[ ] TRAINER BATTLE - Goldenrod Radio Tower 1F - Team Rocket Grunt
+[ ] TRAINER BATTLE - Goldenrod Radio Tower 2F - Team Rocket Grunt
+[ ] TRAINER BATTLE - Goldenrod Radio Tower 2F - [Missable] Team Rocket Grunt
+[ ] TRAINER BATTLE - Goldenrod Radio Tower 2F - [Missable] Team Rocket Grunt
+[ ] TRAINER BATTLE - Goldenrod Radio Tower 2F - Team Rocket Grunt
+[ ] TRAINER BATTLE - Goldenrod Radio Tower 3F - Scientist Marc
+[ ] TRAINER BATTLE - Goldenrod Radio Tower 3F - [Missable] Team Rocket Grunt
+[ ] TRAINER BATTLE - Goldenrod Radio Tower 3F - Team Rocket Grunt
+[ ] TRAINER BATTLE - Goldenrod Radio Tower 4F - Scientist Rich
+[ ] TRAINER BATTLE - Goldenrod Radio Tower 4F - [Missable] Team Rocket Grunt
+[ ] TRAINER BATTLE - Goldenrod Radio Tower 5F - Team Rocket Executive (Petrel)
+[ ] ITEM GIFT - Goldenrod Radio Tower 5F - Receive Basement Key from Team Rocket Executive (Petrel)
+
+[ ] TRAINER BATTLE - Goldenrod Tunnel B1F - PokéManiac Donald
+[ ] TRAINER BATTLE - Goldenrod Tunnel B1F - Super Nerd Teru
+[ ] HIDDEN ITEM - Goldenrod Tunnel B1F - Paralyze Heal
+[ ] FIELD ITEM - Goldenrod Tunnel B1F - Coin Case
+[ ] HIDDEN ITEM - Goldenrod Tunnel B1F - Super Potion
+[ ] TRAINER BATTLE - Goldenrod Tunnel B1F - PokéManiac Isaac
+[ ] TRAINER BATTLE - Goldenrod Tunnel B1F - Super Nerd Eric
+[ ] HIDDEN ITEM - Goldenrod Tunnel B1F - Antidote
+[ ] TRAINER BATTLE - Goldenrod Tunnel B2F - Rival
+[ ] TRAINER BATTLE - Goldenrod Tunnel B2F - Team Rocket Grunt
+[ ] TRAINER BATTLE - Goldenrod Tunnel B2F - Team Rocket Grunt
+[ ] TRAINER BATTLE - Goldenrod Tunnel B2F - Team Rocket Grunt
+[ ] FIELD ITEM - Goldenrod Tunnel B2F - Full Heal
+[ ] TRAINER BATTLE - Goldenrod Tunnel B2F - Burglar Eddie
+[ ] HIDDEN ITEM - Goldenrod Tunnel B2F - Revive
+[ ] TRAINER BATTLE - Goldenrod Tunnel B2F - Burglar Duncan
+[ ] HIDDEN ITEM - Goldenrod Tunnel B2F - Max Potion
+[ ] FIELD ITEM - Goldenrod Tunnel B2F - Smoke Ball
+[ ] TRAINER BATTLE - Goldenrod Tunnel B2F - Team Rocket Grunt
+[ ] FIELD ITEM - Goldenrod Tunnel Warehouse - Ultra Ball
+[ ] TRAINER BATTLE - Goldenrod Tunnel Warehouse - Team Rocket Grunt
+[ ] FIELD ITEM - Goldenrod Tunnel Warehouse - Max Ether
+[ ] TRAINER BATTLE - Goldenrod Tunnel Warehouse - Team Rocket Grunt
+[ ] TRAINER BATTLE - Goldenrod Tunnel Warehouse - Team Rocket Grunt
+[ ] FIELD ITEM - Goldenrod Tunnel Warehouse - TM35 (Sleep Talk)
+[ ] STORY EVENT - Goldenrod Tunnel Warehouse - Receive Card Key from Radio Director
+
+[ ] TRAINER BATTLE - Goldenrod Radio Tower 3F - Team Rocket Grunt
+[ ] TRAINER BATTLE - Goldenrod Radio Tower 4F - Team Rocket Executive (Proton)
+[ ] TRAINER BATTLE - Goldenrod Radio Tower 4F - [Missable] Team Rocket Grunt
+[ ] TRAINER BATTLE - Goldenrod Radio Tower 5F - Team Rocket Executive (Ariana)
+[ ] TRAINER BATTLE - Goldenrod Radio Tower 5F - Team Rocket Executive (Archer)
+[ ] STORY EVENT - Goldenrod Radio Tower 5F - Receive Clear Bell from Radio Director
+[ ] STORY EVENT - Goldenrod Radio Tower - Clear Radio Tower takeover event
+[ ] FIELD ITEM - Goldenrod Radio Tower 5F - Ultra Ball
+[ ] ITEM GIFT - Goldenrod Radio Tower 4F - Receive Pink Bow from Mary
+[ ] ITEM GIFT - Goldenrod Radio Tower 3F - Receive TM11 (Sunny Day) from woman
+
+[ ] TRAINER BATTLE - Blackthorn City Gym - Cooltrainer♂ Paul
+[ ] TRAINER BATTLE - Blackthorn City Gym - Cooltrainer♀ Fran
+[ ] TRAINER BATTLE - Blackthorn City Gym - Cooltrainer♂ Mike
+[ ] TRAINER BATTLE - Blackthorn City Gym - Cooltrainer♂ Cody
+[ ] TRAINER BATTLE - Blackthorn City Gym - Cooltrainer♀ Lola
+[ ] TRAINER BATTLE - Blackthorn City Gym - Leader Clair
+
+[ ] TRAINER BATTLE - Dragon's Den B1F - Cooltrainer♂ Darin
+[ ] FIELD ITEM - Dragon's Den B1F - Calcium
+[ ] HIDDEN ITEM - Dragon's Den B1F - Max Potion
+[ ] TRAINER BATTLE - Dragon's Den B1F - Cooltrainer♀ Cara
+[ ] TRAINER BATTLE - Dragon's Den B1F - Twins Lea & Pia
+[ ] FIELD ITEM - Dragon's Den B1F - Max Elixer
+[ ] HIDDEN ITEM - Dragon's Den B1F - Revive
+[ ] FIELD ITEM - Dragon's Den B1F - Dragon Fang
+[ ] HIDDEN ITEM - Dragon's Den B1F - Max Elixer
+[ ] STORY EVENT - Dragon's Den Shrine - Earn the Rising Badge
+[ ] ITEM GIFT - Dragon's Den Shrine - Receive TM24 (Dragon Breath) from Leader Clair
+[ ] PKMN GIFT - Dragon's Den Shrine - Receive Dratini from Master
+
+[ ] FIELD ITEM - Route 45 - Elixer
+[ ] TRAINER BATTLE - Route 45 - Hiker Erik
+[ ] TRAINER BATTLE - Route 45 - Cooltrainer♂ Ryan
+[ ] TRAINER BATTLE - Route 45 - Hiker Parry
+[ ] FIELD ITEM - Route 45 - Max Potion
+[ ] TRAINER BATTLE - Route 45 - Cooltrainer♀ Kelly
+[ ] TRAINER BATTLE - Route 45 - Blackbelt Kenji
+[ ] FIELD ITEM - Route 45 - Nugget
+[ ] TRAINER BATTLE - Route 45 - Hiker Timothy
+[ ] FIELD ITEM - Route 45 - Revive
+[ ] TRAINER BATTLE - Route 45 - Hiker Michael
+[ ] TRAINER BATTLE - Route 45 - Camper Quentin
+[ ] HIDDEN ITEM - Route 45 - PP Up
+
+[ ] TRAINER BATTLE - Route 45 - Hiker Parry (Rematch 1)
+[ ] TRAINER BATTLE - Route 45 - Hiker Parry (Rematch 2)
+[ ] ITEM GIFT - Route 45 - Receive Iron from Hiker Parry (Rematch 2)
+
+[ ] TRAINER BATTLE - Route 46 - Camper Ted
+[ ] TRAINER BATTLE - Route 46 - Picnicker Erin
+[ ] FIELD ITEM - Route 46 - X Speed
+[ ] TRAINER BATTLE - Route 46 - Hiker Bailey
+
+[ ] TRAINER BATTLE - Route 46 - Picnicker Erin (Rematch 1)
+[ ] TRAINER BATTLE - Route 46 - Picnicker Erin (Rematch 2)
+[ ] ITEM GIFT - Route 46 - Receive Calcium from Picnicker Erin (Rematch 2)
+
+[ ] ITEM GIFT - Dark Cave - Receive Black Glasses from man
+[ ] FIELD ITEM - Dark Cave - Revive
+[ ] FIELD ITEM - Dark Cave - TM13 (Snore)
+[ ] HIDDEN ITEM - Dark Cave - Elixer
+[ ] FIELD ITEM - Dark Cave - Hyper Potion
+[ ] FIELD ITEM - Dark Cave - Full Heal
+[ ] FIELD ITEM - Dark Cave - Dire Hit
+[ ] FIELD ITEM - Dark Cave - Potion
+
+[ ] ITEM GIFT - New Bark Town Elm's Lab - Receive Master Ball from Elm
+
+[ ] FIELD ITEM - Route 27 - Rare Candy
+[ ] FIELD ITEM - Tohjo Falls - Moon Stone
+[ ] TRAINER BATTLE - Route 27 - Cooltrainer♀ Megan
+[ ] ITEM GIFT - Route 27 House - Receive TM37 (Sandstorm) from woman
+[ ] TRAINER BATTLE - Route 27 - Cooltrainer♂ Blake
+[ ] TRAINER BATTLE - Route 27 - Cooltrainer♂ Brian
+[ ] TRAINER BATTLE - Route 27 - Psychic Gilbert
+[ ] TRAINER BATTLE - Route 27 - Bird Keeper Jose
+[ ] FIELD ITEM - Route 27 - TM22 (Solar Beam)
+[ ] TRAINER BATTLE - Route 27 - Cooltrainer♀ Reena
+
+[ ] TRAINER BATTLE - Route 27 - Bird Keeper Jose (Rematch 1)
+[ ] TRAINER BATTLE - Route 27 - Bird Keeper Jose (Rematch 2)
+[ ] TRAINER BATTLE - Route 27 - Cooltrainer♀ Reena (Rematch 1)
+[ ] TRAINER BATTLE - Route 27 - Cooltrainer♀ Reena (Rematch 2)
+
+[ ] TRAINER BATTLE - Route 26 - Fisher Scott
+[ ] TRAINER BATTLE - Route 26 - Psychic Richard
+[ ] TRAINER BATTLE - Route 26 - Cooltrainer♀ Joyce
+[ ] TRAINER BATTLE - Route 26 - Cooltrainer♂ Gaven
+[ ] TRAINER BATTLE - Route 26 - Cooltrainer♂ Jake
+[ ] TRAINER BATTLE - Route 26 - Cooltrainer♀ Beth
+[ ] FIELD ITEM - Route 26 - Max Elixer
+
+[ ] TRAINER BATTLE - Route 26 - Cooltrainer♂ Gaven (Rematch 1)
+[ ] TRAINER BATTLE - Route 26 - Cooltrainer♂ Gaven (Rematch 2)
+[ ] TRAINER BATTLE - Route 26 - Cooltrainer♀ Beth (Rematch 1)
+[ ] TRAINER BATTLE - Route 26 - Cooltrainer♀ Beth (Rematch 2)
+
+[ ] HIDDEN ITEM - Victory Road - Full Heal
+[ ] FIELD ITEM - Victory Road - Full Heal
+[ ] FIELD ITEM - Victory Road - Max Revive
+[ ] FIELD ITEM - Victory Road - HP Up
+[ ] FIELD ITEM - Victory Road - Full Restore
+[ ] HIDDEN ITEM - Victory Road - Max Potion
+[ ] FIELD ITEM - Victory Road - TM26 (Earthquake)
+[ ] TRAINER BATTLE - Victory Road - Rival
+
+[ ] FLY SPOT - Indigo Plateau - Unlock Indigo Plateau fly spot
+[ ] STORY EVENT - Indigo Plateau - Become Champion and complete main story
+
+[ ] ITEM GIFT - New Bark Town Elm's Lab - Receive SS. Ticket from Elm
+
+[ ] TRAINER BATTLE - S.S. Aqua First Trip - [Missable] Hiker Noland
+[ ] TRAINER BATTLE - S.S. Aqua First Trip - [Missable] Firebreather Lyle
+[ ] TRAINER BATTLE - S.S. Aqua First Trip - [Missable] Pokéfan♂ Colin
+[ ] TRAINER BATTLE - S.S. Aqua First Trip - [Missable] Twins Meg & Peg
+[ ] TRAINER BATTLE - S.S. Aqua First Trip - Sailor Stanly
+[ ] TRAINER BATTLE - S.S. Aqua First Trip - [Missable] Juggler Fritz
+[ ] TRAINER BATTLE - S.S. Aqua First Trip - [Missable] Sailor Jeff
+[ ] TRAINER BATTLE - S.S. Aqua First Trip - [Missable] Picnicker Debra
+[ ] STORY EVENT - S.S. Aqua First Trip - [Missable] Receive Metal Coat from grandpa
+
+[ ] FLY SPOT - Vermilion City - Unlock Vermilion City fly spot
+[ ] HIDDEN ITEM - Vermilion City Harbor - Iron
+[ ] ITEM GIFT - Vermilion City Fan Club - Receive Rare Candy from chairman
+[ ] HIDDEN ITEM - Vermilion City - Full Heal
+
+[ ] TRAINER BATTLE - Vermilion City Gym - Guitarist Vincent
+[ ] TRAINER BATTLE - Vermilion City Gym - Juggler Horton
+[ ] TRAINER BATTLE - Vermilion City Gym - Gentleman Gregory
+[ ] TRAINER BATTLE - Vermilion City Gym - Leader Lt. Surge
+[ ] STORY EVENT - Vermilion City Gym - Earn the Thunder Badge
+
+[ ] STATIC ENCOUNTER - Vermilion City - Capture/Defeat Snorlax
+[ ] ITEM GIFT - Vermilion City Fan Club - Receive Lost Item from man
+[ ] ITEM GIFT - Vermilion City - Receive HP Up from man
+
+[ ] TRAINER BATTLE - Route 6 - Pokéfan♂ Rex
+[ ] TRAINER BATTLE - Route 6 - Pokéfan♂ Allan
+
+[ ] FLY SPOT - Saffron City - Unlock Saffron City fly spot
+[ ] ITEM GIFT - Saffron City Mr. Psychic's House - Receive TM29 (Psychic) from Mr. Psychic
+[ ] ITEM GIFT - Saffron City Silph Co. - Receive Up-Grade from old man
+[ ] FIELD ITEM - Saffron City Dojo - Focus Band
+
+[ ] TRAINER BATTLE - Saffron City Gym - Medium Rebecca
+[ ] TRAINER BATTLE - Saffron City Gym - Psychic Franklin
+[ ] TRAINER BATTLE - Saffron City Gym - Psychic Jared
+[ ] TRAINER BATTLE - Saffron City Gym - Medium Doris
+[ ] TRAINER BATTLE - Saffron City Gym - Leader Sabrina
+[ ] STORY EVENT - Saffron City Gym - Earn the Marsh Badge
+
+[ ] SIDE EVENT - Saffron City Copycat's House - Return Lost Item to Copycat
+[ ] ITEM GIFT - Saffron City Copycat's House - Receive Pass from Copycat
+
+[ ] FLY SPOT - Celadon City - Unlock Celadon City fly spot
+[ ] ITEM GIFT - Celadon City Mansion Rooftop - [Night] Receive TM03 (Curse) from man
+[ ] ITEM GIFT - Celadon City Game Corner - Receive 18 coins from gambler
+[ ] HIDDEN ITEM - Celadon City Restaurant - Leftovers
+[ ] HIDDEN ITEM - Celadon City - PP Up
+
+[ ] TRAINER BATTLE - Celadon City Gym - Twins Jo & Zoe
+[ ] TRAINER BATTLE - Celadon City Gym - Picnicker Tanya
+[ ] TRAINER BATTLE - Celadon City Gym - Lass Michelle
+[ ] TRAINER BATTLE - Celadon City Gym - Beauty Julia
+[ ] TRAINER BATTLE - Celadon City Gym - Leader Erika
+[ ] STORY EVENT - Celadon City Gym - Earn the Rainbow Badge
+[ ] ITEM GIFT - Celadon City Gym - Receive TM19 (Giga Drain) from Leader Erika
+
+[ ] TRAINER BATTLE - Route 17 - Biker Riley
+[ ] TRAINER BATTLE - Route 17 - Biker Glenn
+[ ] HIDDEN ITEM - Route 17 - Max Ether
+[ ] TRAINER BATTLE - Route 17 - Biker Joel
+[ ] HIDDEN ITEM - Route 17 - Max Elixer
+[ ] TRAINER BATTLE - Route 17 - Biker Charles
+
+[ ] TRAINER BATTLE - Route 18 - Bird Keeper Bob
+[ ] TRAINER BATTLE - Route 18 - Bird Keeper Boris
+
+[ ] FLY SPOT - Fuchsia City - Unlock Fuchsia City fly spot
+[ ] TRAINER BATTLE - Fuchsia City Gym - Lass Linda
+[ ] TRAINER BATTLE - Fuchsia City Gym - Picnicker Cindy
+[ ] TRAINER BATTLE - Fuchsia City Gym - Camper Barry
+[ ] TRAINER BATTLE - Fuchsia City Gym - Lass Alice
+[ ] TRAINER BATTLE - Fuchsia City Gym - Leader Janine
+[ ] STORY EVENT - Fuchsia City Gym - Earn the Soul Badge
+[ ] ITEM GIFT - Fuchsia City Gym - Receive TM06 (Toxic) from Leader Janine
+
+[ ] TRAINER BATTLE - Route 8 - Biker Dwayne
+[ ] TRAINER BATTLE - Route 8 - Biker Harris
+[ ] TRAINER BATTLE - Route 8 - Biker Zeke
+[ ] TRAINER BATTLE - Route 8 - Super Nerd Sam
+[ ] TRAINER BATTLE - Route 8 - Super Nerd Tom
+
+[ ] FLY SPOT - Lavender Town - Unlock Lavender Town fly spot
+[ ] SIDE EVENT - Lavender Radio Tower 1F - Receive the Radio Expansion card for the PokéGear from the manager
+
+[ ] TRAINER BATTLE - Route 12 - Fisher Kyle
+[ ] HIDDEN ITEM - Route 12 - Elixer
+[ ] TRAINER BATTLE - Route 12 - Fisher Martin
+[ ] TRAINER BATTLE - Route 12 - Fisher Stephen
+[ ] ITEM GIFT - Route 12 House - Receive Super Rod from fisherman
+[ ] TRAINER BATTLE - Route 12 - Fisher Barney
+[ ] FIELD ITEM - Route 12 - Calcium
+[ ] FIELD ITEM - Route 12 - Nugget
+
+[ ] TRAINER BATTLE - Route 11 - Psychic Herman
+[ ] HIDDEN ITEM - Route 11 - Revive
+[ ] TRAINER BATTLE - Route 11 - Youngster Jason
+[ ] TRAINER BATTLE - Route 11 - Youngster Owen
+[ ] TRAINER BATTLE - Route 11 - Psychic Fidel
+
+[ ] TRAINER BATTLE - Route 13 - Bird Keeper Bret
+[ ] TRAINER BATTLE - Route 13 - Bird Keeper Perry
+[ ] TRAINER BATTLE - Route 13 - Pokéfan♂ Joshua
+[ ] HIDDEN ITEM - Route 13 - Calcium
+[ ] TRAINER BATTLE - Route 13 - Pokéfan♂ Alex
+[ ] TRAINER BATTLE - Route 13 - Hiker Kenny
+
+[ ] TRAINER BATTLE - Route 14 - Pokéfan♂ Carter
+[ ] TRAINER BATTLE - Route 14 - Pokéfan♂ Trevor
+[ ] IN-GAME TRADE - Route 14 - Trade Chansey for Aerodactyl (AEROY)
+[ ] TRAINER BATTLE - Route 14 - Bird Keeper Roy
+
+[ ] TRAINER BATTLE - Route 15 - Schoolboy Johnny
+[ ] TRAINER BATTLE - Route 15 - Teacher Colette
+[ ] TRAINER BATTLE - Route 15 - Schoolboy Billy
+[ ] TRAINER BATTLE - Route 15 - Teacher Hillary
+[ ] TRAINER BATTLE - Route 15 - Schoolboy Tommy
+[ ] TRAINER BATTLE - Route 15 - Schoolboy Kipp
+[ ] FIELD ITEM - Route 15 - PP Up
+
+[ ] ITEM GIFT - Route 5 House - Receive Cleanse Tag from woman
+[ ] HIDDEN ITEM - Underground Path North-South - Full Restore
+[ ] HIDDEN ITEM - Underground Path North-South - X Special
+
+[ ] FLY SPOT - Cerulean City - Unlock Cerulean City fly spot
+[ ] HIDDEN ITEM - Cerulean City - Berserk Gene
+[ ] HIDDEN ITEM - Cerulean City Gym - Machine Part
+
+[ ] TRAINER BATTLE - Cerulean City Gym - Swimmer♀ Briana
+[ ] TRAINER BATTLE - Cerulean City Gym - Swimmer♂ Parker
+[ ] TRAINER BATTLE - Cerulean City Gym - Swimmer♀ Diana
+[ ] TRAINER BATTLE - Cerulean City Gym - Leader Misty
+[ ] STORY EVENT - Cerulean City Gym - Earn the Cascade Badge
+
+[ ] TRAINER BATTLE - Route 9 - Picnicker Edna
+[ ] TRAINER BATTLE - Route 9 - Camper Sid
+[ ] TRAINER BATTLE - Route 9 - Camper Dean
+[ ] TRAINER BATTLE - Route 9 - Hiker Tim
+[ ] TRAINER BATTLE - Route 9 - Picnicker Heidi
+[ ] HIDDEN ITEM - Route 9 - Ether
+[ ] TRAINER BATTLE - Route 9 - Hiker Sidney
+
+[ ] IN-GAME TRADE - Power Plant - Trade Dugtrio for Magneton (MAGGIE)
+[ ] ITEM GIFT - Power Plant - Receive TM07 (Zap Cannon) from Power Plant Manager for recovering Machine Part
+[ ] STORY EVENT - Power Plant - Restore power to Kanto
+
+[ ] HIDDEN ITEM - Rock Tunnel 1F - X Accuracy
+[ ] HIDDEN ITEM - Rock Tunnel 1F - X Defense
+[ ] FIELD ITEM - Rock Tunnel 1F - TM47 (Steel Wing)
+[ ] FIELD ITEM - Rock Tunnel 1F - Elixer
+[ ] FIELD ITEM - Rock Tunnel B1F - Iron
+[ ] FIELD ITEM - Rock Tunnel B1F - Revive
+[ ] FIELD ITEM - Rock Tunnel B1F - PP Up
+[ ] HIDDEN ITEM - Rock Tunnel B1F - Max Potion
+
+[ ] TRAINER BATTLE - Route 10 - Pokéfan♂ Robert
+[ ] TRAINER BATTLE - Route 10 - Hiker Jim
+
+[ ] HIDDEN ITEM - Route 25 - Potion
+[ ] TRAINER BATTLE - Route 25 - Schoolboy Dudley
+[ ] TRAINER BATTLE - Route 25 - Lass Ellen
+[ ] TRAINER BATTLE - Route 25 - Schoolboy Joe
+[ ] TRAINER BATTLE - Route 25 - Lass Laura
+[ ] TRAINER BATTLE - Route 25 - Camper Lloyd
+[ ] TRAINER BATTLE - Route 25 - Lass Shannon
+[ ] TRAINER BATTLE - Route 25 - Super Nerd Pat
+[ ] ITEM GIFT - Route 25 - Receive Nugget from Cooltrainer Kevin
+[ ] TRAINER BATTLE - Route 25 - Cooltrainer♂ Kevin
+[ ] FIELD ITEM - Route 25 - Protein
+[ ] ITEM GIFT - Route 25 Sea Cottage - Receive Everstone from Bill's grandpa
+[ ] ITEM GIFT - Route 25 Sea Cottage - Receive Leaf Stone from Bill's grandpa
+[ ] ITEM GIFT - Route 25 Sea Cottage - Receive Water Stone from Bill's grandpa
+[ ] ITEM GIFT - Route 25 Sea Cottage - Receive Fire Stone from Bill's grandpa
+[ ] ITEM GIFT - Route 25 Sea Cottage - Receive Thunder Stone from Bill's grandpa
+
+[ ] HIDDEN ITEM - Diglett's Cave - Max Revive
+
+[ ] FIELD ITEM - Route 2 - Carbos
+[ ] ITEM GIFT - Route 2 House - Receive Nugget from guy
+[ ] FIELD ITEM - Route 2 - Elixer
+[ ] TRAINER BATTLE - Route 2 - Bug Catcher Rob
+[ ] TRAINER BATTLE - Route 2 - Bug Catcher Doug
+[ ] FIELD ITEM - Route 2 - Dire Hit
+[ ] HIDDEN ITEM - Route 2 - Full Restore
+[ ] HIDDEN ITEM - Route 2 - Revive
+[ ] HIDDEN ITEM - Route 2 - Max Ether
+[ ] HIDDEN ITEM - Route 2 - Full Heal
+[ ] FIELD ITEM - Route 2 - Max Potion
+[ ] TRAINER BATTLE - Route 2 - Bug Catcher Ed
+
+[ ] FLY SPOT - Pewter City - Unlock Pewter City fly spot
+[ ] STORY EVENT - Pewter City - Receive Silver Wing from old man
+[ ] IN-GAME TRADE - Pewter City House - Trade Haunter for Xatu (PAUL)
+
+[ ] TRAINER BATTLE - Pewter City Gym - Camper Jerry
+[ ] TRAINER BATTLE - Pewter City Gym - Leader Brock
+[ ] STORY EVENT - Pewter City Gym - Earn the Boulder Badge
+
+[ ] TRAINER BATTLE - Route 3 - Youngster Warren
+[ ] TRAINER BATTLE - Route 3 - Youngster Jimmy
+[ ] TRAINER BATTLE - Route 3 - Firebreather Otis
+[ ] TRAINER BATTLE - Route 3 - Firebreather Burt
+
+[ ] TRAINER BATTLE - Mt. Moon - Rival
+
+[ ] HIDDEN ITEM - Route 4 - Ultra Ball
+[ ] TRAINER BATTLE - Route 4 - Picnicker Hope
+[ ] TRAINER BATTLE - Route 4 - Bird Keeper Hank
+[ ] TRAINER BATTLE - Route 4 - Picnicker Sharon
+[ ] FIELD ITEM - Route 4 - HP Up
+
+[ ] TRAINER BATTLE - Route 1 - Schoolboy Danny
+[ ] TRAINER BATTLE - Route 1 - Cooltrainer♀ Quinn
+
+[ ] FLY SPOT - Pallet Town - Unlock Pallet Town fly spot
+[ ] SIDE EVENT - Pallet Town Red's House - Meet Red's mom
+[ ] STORY EVENT - Pallet Town Oak's Lab - Gain access to Mt. Silver
+
+[ ] TRAINER BATTLE - Route 21 - Swimmer♀ Nikki
+[ ] TRAINER BATTLE - Route 21 - Fisher Arnold
+[ ] TRAINER BATTLE - Route 21 - Swimmer♂ Seth
+
+[ ] FLY SPOT - Cinnabar Island - Unlock Cinnabar Island fly spot
+[ ] HIDDEN ITEM - Cinnabar Island - Rare Candy
+
+[ ] TRAINER BATTLE - Route 19 - Swimmer♂ Jerome
+[ ] TRAINER BATTLE - Route 19 - Swimmer♂ Tucker
+[ ] TRAINER BATTLE - Route 19 - Swimmer♀ Dawn
+[ ] TRAINER BATTLE - Route 19 - Swimmer♂ Harold
+
+[ ] TRAINER BATTLE - Route 20 - Swimmer♀ Nicole
+[ ] TRAINER BATTLE - Route 20 - Swimmer♀ Lori
+[ ] TRAINER BATTLE - Route 20 - Swimmer♂ Cameron
+[ ] TRAINER BATTLE - Seafoam Islands Cinnabar Gym - Leader Blaine
+[ ] STORY EVENT - Seafoam Islands Cinnabar Gym - Earn the Volcano Badge
+
+[ ] FLY SPOT - Viridian City - Unlock Viridian City fly spot
+[ ] ITEM GIFT - Viridian City - Receive TM42 (Dream Eater) from man
+[ ] TRAINER BATTLE - Viridian City Gym - Leader Blue
+[ ] STORY EVENT - Viridian City Gym - Earn the Earth Badge
+
+[ ] FIELD ITEM - Whirl Islands North-East - Ultra Ball
+[ ] FIELD ITEM - Whirl Islands South-West - Ultra Ball
+[ ] HIDDEN ITEM - Whirl Islands B1F - Rare Candy
+[ ] HIDDEN ITEM - Whirl Islands B1F - Ultra Ball
+[ ] HIDDEN ITEM - Whirl Islands B1F - Full Restore
+[ ] FIELD ITEM - Whirl Islands B1F - Full Restore
+[ ] FIELD ITEM - Whirl Islands B1F - Carbos
+[ ] FIELD ITEM - Whirl Islands B1F - Calcium
+[ ] FIELD ITEM - Whirl Islands B1F - Nugget
+[ ] FIELD ITEM - Whirl Islands B1F - Escape Rope
+[ ] FIELD ITEM - Whirl Islands B2F - Full Restore
+[ ] FIELD ITEM - Whirl Islands B2F - Max Revive
+[ ] FIELD ITEM - Whirl Islands B2F - Max Elixer
+[ ] STATIC ENCOUNTER - Whirl Islands B2F Inner Cave - Capture/Defeat Lugia
+
+[ ] TRAINER BATTLE - Ecruteak City Wise Trio Room - Sage Gaku
+[ ] TRAINER BATTLE - Ecruteak City Wise Trio Room - Sage Masa
+[ ] TRAINER BATTLE - Ecruteak City Wise Trio Room - Sage Koji
+
+[ ] STATIC ENCOUNTER - Tin Tower 1F - Capture/Defeat Suicune
+[ ] STORY EVENT - Tin Tower 1F - Receive Rainbow Wing from Sage
+[ ] FIELD ITEM - Tin Tower 3F - Full Heal
+[ ] FIELD ITEM - Tin Tower 4F - Ultra Ball
+[ ] FIELD ITEM - Tin Tower 4F - Escape Rope
+[ ] FIELD ITEM - Tin Tower 4F - PP Up
+[ ] HIDDEN ITEM - Tin Tower 4F - Max Potion
+[ ] FIELD ITEM - Tin Tower 5F - Rare Candy
+[ ] HIDDEN ITEM - Tin Tower 5F - Carbos
+[ ] HIDDEN ITEM - Tin Tower 5F - Full Restore
+[ ] FIELD ITEM - Tin Tower 6F - Max Potion
+[ ] FIELD ITEM - Tin Tower 7F - Max Revive
+[ ] FIELD ITEM - Tin Tower 8F - Nugget
+[ ] FIELD ITEM - Tin Tower 8F - Max Elixer
+[ ] FIELD ITEM - Tin Tower 8F - Full Restore
+[ ] FIELD ITEM - Tin Tower 9F - HP Up
+[ ] STATIC ENCOUNTER - Tin Tower Top - Capture/Defeat Ho-Oh
+
+[ ] ITEM GIFT - Route 28 House - Receive TM47 (Steel Wing) from celebrity
+[ ] HIDDEN ITEM - Route 28 - Rare Candy
+
+[ ] FLY SPOT - Mt. Silver - Unlock Mt. Silver fly spot
+[ ] HIDDEN ITEM - Mt. Silver Outside - Full Restore
+[ ] FIELD ITEM - Mt. Silver Section 1 - Escape Rope
+[ ] FIELD ITEM - Mt. Silver Section 1 - Protein
+[ ] FIELD ITEM - Mt. Silver Section 1 - Ultra Ball
+[ ] HIDDEN ITEM - Mt. Silver Section 1 - Dire Hit
+[ ] FIELD ITEM - Mt. Silver Section 1 - Max Elixer
+[ ] HIDDEN ITEM - Mt. Silver Section 1 - Ultra Ball
+[ ] HIDDEN ITEM - Mt. Silver Section 2 - Max Potion
+[ ] FIELD ITEM - Mt. Silver Section 2 - Ultra Ball
+[ ] FIELD ITEM - Mt. Silver Section 2 - PP Up
+[ ] FIELD ITEM - Mt. Silver Section 2 - Calcium
+[ ] FIELD ITEM - Mt. Silver Section 2 Cave - Max Revive
+[ ] FIELD ITEM - Mt. Silver Section 2 Cave - Full Restore
+[ ] TRAINER BATTLE - Mt. Silver Section 3 - Trainer Red
+
+[ ] TRAINER BATTLE - S.S. Aqua Eastbound - Cooltrainer♂ Sean
+[ ] TRAINER BATTLE - S.S. Aqua Eastbound - Cooltrainer♀ Carol
+[ ] TRAINER BATTLE - S.S. Aqua Eastbound - Gentleman Edward
+[ ] TRAINER BATTLE - S.S. Aqua Eastbound - Beauty Cassie
+[ ] TRAINER BATTLE - S.S. Aqua Eastbound - Psychic Rodney
+[ ] TRAINER BATTLE - S.S. Aqua Eastbound - Super Nerd Shawn
+[ ] TRAINER BATTLE - S.S. Aqua Eastbound - Fisher Jonah
+[ ] TRAINER BATTLE - S.S. Aqua Eastbound - Sailor Garrett
+[ ] TRAINER BATTLE - S.S. Aqua Eastbound - Blackbelt Wai
+
+[ ] TRAINER BATTLE - S.S. Aqua Westbound - PokéManiac Ethan
+[ ] TRAINER BATTLE - S.S. Aqua Westbound - Burglar Corey
+[ ] TRAINER BATTLE - S.S. Aqua Westbound - Bug Catcher Ken
+[ ] TRAINER BATTLE - S.S. Aqua Westbound - Guitarist Clyde
+[ ] TRAINER BATTLE - S.S. Aqua Westbound - Pokéfan♂ Jeremy
+[ ] TRAINER BATTLE - S.S. Aqua Westbound - Pokéfan♀ Georgia
+[ ] TRAINER BATTLE - S.S. Aqua Westbound - Sailor Kenneth
+[ ] TRAINER BATTLE - S.S. Aqua Westbound - Teacher Shirley
+[ ] TRAINER BATTLE - S.S. Aqua Westbound - Schoolboy Nate
+[ ] TRAINER BATTLE - S.S. Aqua Westbound - Schoolboy Ricky
+
+[ ] COLLECTABLE - Decoration: Feathery Bed
+[ ] COLLECTABLE - Decoration: Pink Bed
+[ ] COLLECTABLE - Decoration: Polkadot Bed
+[ ] COLLECTABLE - Decoration: Pikachu Bed
+[ ] COLLECTABLE - Decoration: Red Carpet
+[ ] COLLECTABLE - Decoration: Blue Carpet
+[ ] COLLECTABLE - Decoration: Yellow Carpet
+[ ] COLLECTABLE - Decoration: Green Carpet
+[ ] COLLECTABLE - Decoration: Magna Plant
+[ ] COLLECTABLE - Decoration: Tropic Plant
+[ ] COLLECTABLE - Decoration: Jumbo Plant
+[ ] COLLECTABLE - Decoration: Town Map
+[ ] COLLECTABLE - Decoration: Pikachu Poster
+[ ] COLLECTABLE - Decoration: Clefairy Poster
+[ ] COLLECTABLE - Decoration: Jigglypuff Poster
+[ ] COLLECTABLE - Decoration: NES
+[ ] COLLECTABLE - Decoration: Super NES
+[ ] COLLECTABLE - Decoration: Nintendo64
+[ ] COLLECTABLE - Decoration: Virtual Boy
+[ ] COLLECTABLE - Decoration: Pikachu Doll
+[ ] COLLECTABLE - Decoration: Surfing Pikachu Doll
+[ ] COLLECTABLE - Decoration: Clefairy Doll
+[ ] COLLECTABLE - Decoration: Jigglypuff Doll
+[ ] COLLECTABLE - Decoration: Bulbasaur Doll
+[ ] COLLECTABLE - Decoration: Charmander Doll
+[ ] COLLECTABLE - Decoration: Squirtle Doll
+[ ] COLLECTABLE - Decoration: Poliwag Doll
+[ ] COLLECTABLE - Decoration: Diglett Doll
+[ ] COLLECTABLE - Decoration: Starmie Doll
+[ ] COLLECTABLE - Decoration: Magikarp Doll
+[ ] COLLECTABLE - Decoration: Oddish Doll
+[ ] COLLECTABLE - Decoration: Gengar Doll
+[ ] COLLECTABLE - Decoration: Shellder Doll
+[ ] COLLECTABLE - Decoration: Grimer Doll
+[ ] COLLECTABLE - Decoration: Voltorb Doll
+[ ] COLLECTABLE - Decoration: Weedle Doll
+[ ] COLLECTABLE - Decoration: Unown Doll
+[ ] COLLECTABLE - Decoration: Geodude Doll
+[ ] COLLECTABLE - Decoration: Machop Doll
+[ ] COLLECTABLE - Decoration: Tentacool Doll
+[ ] COLLECTABLE - Decoration: Gold Trophy
+[ ] COLLECTABLE - Decoration: Silver Trophy
+[ ] COLLECTABLE - Decoration: Big Snorlax Doll
+[ ] COLLECTABLE - Decoration: Big Onix Doll
+[ ] COLLECTABLE - Decoration: Big Lapras Doll
+
+[ ] SIDE EVENT - Help the Bike Shop owner advertise his bike
+
+[ ] SIDE EVENT - Lake of Rage House - Beat the Magikarp size record
+
+[ ] SIDE EVENT - Catch PokéRus for the first time
+
+[ ] SIDE EVENT - Complete the regional Johto Pokédex
+[ ] SIDE EVENT - Register the mythical Mew in the Pokédex
+[ ] SIDE EVENT - Register the mythical Celebi in the Pokédex
+[ ] SIDE EVENT - Fully complete the Pokédex (251 species registered)
+
+
+
+[ ] BERRY TREE - Route 29 - [Daily] Collect Berry from Berry Tree
+[ ] BERRY TREE - Route 30 - [Daily] Collect Berry from Berry Tree
+[ ] BERRY TREE - Route 30 - [Daily] Collect PsnCureBerry from Berry Tree
+[ ] BERRY TREE - Route 31 - [Daily] Collect Bitter Berry from Berry Tree
+[ ] BERRY TREE - Violet City - [Daily] Collect PrzCureBerry from Berry Tree
+[ ] BERRY TREE - Route 33 - [Daily] Collect PsnCureBerry from Berry Tree
+[ ] BERRY TREE - Azalea Town - [Daily] Collect White Apricorn from Berry Tree
+[ ] BERRY TREE - Route 35 - [Daily] Collect MysteryBerry from Berry Tree
+[ ] BERRY TREE - Route 36 - [Daily] Collect Ice Berry from Berry Tree
+[ ] BERRY TREE - Route 37 - [Daily] Collect Red Apricorn from Berry Tree
+[ ] BERRY TREE - Route 37 - [Daily] Collect Blue Apricorn from Berry Tree
+[ ] BERRY TREE - Route 37 - [Daily] Collect Black Apricorn from Berry Tree
+[ ] BERRY TREE - Route 38 - [Daily] Collect Berry from Berry Tree
+[ ] BERRY TREE - Route 39 - [Daily] Collect Mint Berry from Berry Tree
+[ ] BERRY TREE - Route 42 - [Daily] Collect Pink Apricorn from Berry Tree
+[ ] BERRY TREE - Route 42 - [Daily] Collect Green Apricorn from Berry Tree
+[ ] BERRY TREE - Route 42 - [Daily] Collect Yellow Apricorn from Berry Tree
+[ ] BERRY TREE - Route 43 - [Daily] Collect Bitter Berry from Berry Tree
+[ ] BERRY TREE - Route 44 - [Daily] Collect Burnt Berry from Berry Tree
+[ ] BERRY TREE - Route 45 - [Daily] Collect MysteryBerry from Berry Tree
+[ ] BERRY TREE - Route 46 - [Daily] Collect Berry from Berry Tree
+[ ] BERRY TREE - Route 46 - [Daily] Collect PrzCureBerry from Berry Tree
+[ ] BERRY TREE - Route 26 - [Daily] Collect Ice Berry from Berry Tree
+[ ] BERRY TREE - Route 1 - [Daily] Collect Bitter Berry from Berry Tree
+[ ] BERRY TREE - Route 2 - [Daily] Collect PsnCureBerry from Berry Tree
+[ ] BERRY TREE - Pewter City - [Daily] Collect Ice Berry from Berry Tree
+[ ] BERRY TREE - Pewter City - [Daily] Collect Mint Berry from Berry Tree
+[ ] BERRY TREE - Route 8 - [Daily] Collect PrzCureBerry from Berry Tree
+[ ] BERRY TREE - Route 11 - [Daily] Collect Berry from Berry Tree
+[ ] BERRY TREE - Fuchsia City - [Daily] Collect Burnt Berry from Berry Tree
+
+[ ] SIDE EVENT - Azalea Town Kurt's House - [Daily] Give Apricorn to Kurt make balls
+[ ] SIDE EVENT - Goldenrod Radio Tower 1F - [Daily] Win any prize in the Lucky Number Show
+[ ] SIDE EVENT - Goldenrod Radio Tower 2F - [Daily Night] Participate in the Buena's Password Show
+[ ] SIDE EVENT - Goldenrod Tunnel B1F - [Daily] Give a haircut to a party member
+[ ] SIDE EVENT - Pallet Town Blue's House - [Daily 3PM] Let Daisy groom a party member
+[ ] TRAINER BATTLE - Viridian City Trainer Hall - [Daily] Battle in the Trainer Hall
+
+[ ] HIDDEN ITEM - Mt. Moon Square - [Monday Night] Moon Stone
+[ ] STATIC ENCOUNTER - Union Cave B2F - [Friday] Capture/Defeat Lapras
+[ ] ITEM GIFT - Goldenrod Department Store 5F - [Sunday] Receive TM27 (Return) / TM21 (Frustration) from receptionist
+
+[ ] TRAINER BATTLE - Indigo Plateau - [Monday, Wednesday] Rival
+[ ] SIDE EVENT - National Park - [Tuesday, Thursday, Saturday] Participate in the Bug Catching Contest
+[ ] SIDE EVENT - Goldenrod City - [Wednesday, Saturday] Teach a move from the Move Tutor
