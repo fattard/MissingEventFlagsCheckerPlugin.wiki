@@ -330,7 +330,7 @@
 [ ] TRAINER BATTLE - Route 12 - Fisherman (Chip)
 [ ] TRAINER BATTLE - Route 12 - Fisherman (Hank)
 [ ] TRAINER BATTLE - Route 12 - Fisherman (Elliot)
-[ ] STATIC BATTLE - Route 12 - Capture/Defeat Snorlax
+[ ] STATIC ENCOUNTER - Route 12 - Capture/Defeat Snorlax
 [ ] HIDDEN ITEM - Route 12 - Hyper Potion
 [ ] TRAINER BATTLE - Route 12 - Rocker (Luca)
 [ ] ITEM GIFT - Route 12 House - Super Rod from Fishing Guru
@@ -376,7 +376,7 @@
 [ ] ITEM GIFT - Route 15 Gate - Exp. All from Oak's Aide
 
 [ ] ITEM GIFT - Route 16 House - HM02 (Fly) from girl
-[ ] STATIC BATTLE - Route 16 - Capture/Defeat Snorlax
+[ ] STATIC ENCOUNTER - Route 16 - Capture/Defeat Snorlax
 [ ] TRAINER BATTLE - Route 16 - Biker (Lao)
 [ ] TRAINER BATTLE - Route 16 - Cue Ball (Koji)
 [ ] TRAINER BATTLE - Route 16 - Cue Ball (Luke)
@@ -535,7 +535,7 @@
 [ ] HIDDEN ITEM - Seafoam Islands B2F - Nugget
 [ ] HIDDEN ITEM - Seafoam Islands B3F - Max Elixer
 [ ] HIDDEN ITEM - Seafoam Islands B4F - Ultra Ball
-[ ] STATIC BATTLE - Seafoam Islands B4F - Capture/Defeat Articuno
+[ ] STATIC ENCOUNTER - Seafoam Islands B4F - Capture/Defeat Articuno
 
 [ ] FLY SPOT - Cinnabar Island - Unlock Cinnabar Island fly spot
 [ ] ITEM GIFT - Cinnabar Island Pokémon Lab - TM35 (Metronome) from scientist
@@ -617,7 +617,7 @@
 [ ] TRAINER BATTLE - Victory Road 2F - PokéManiac (Dawson)
 [ ] HIDDEN ITEM - Victory Road 2F - Ultra Ball
 [ ] FIELD ITEM - Victory Road 2F - Guard Spec.
-[ ] STATIC BATTLE - Victory Road 2F - Capture/Defeat Moltres
+[ ] STATIC ENCOUNTER - Victory Road 2F - Capture/Defeat Moltres
 [ ] HIDDEN ITEM - Victory Road 2F - Full Restore
 [ ] TRAINER BATTLE - Victory Road 3F - Cooltrainer♂ (George)
 [ ] FIELD ITEM - Victory Road 3F - TM47 (Explosion)
@@ -628,21 +628,21 @@
 
 [ ] TRAINER BATTLE - Route 10 - PokéManiac (Mark)
 [ ] FIELD ITEM - Power Plant - Carbos
-[ ] STATIC BATTLE - Power Plant - Capture/Defeat Voltorb
-[ ] STATIC BATTLE - Power Plant - Capture/Defeat Voltorb
-[ ] STATIC BATTLE - Power Plant - Capture/Defeat Electrode
+[ ] STATIC ENCOUNTER - Power Plant - Capture/Defeat Voltorb
+[ ] STATIC ENCOUNTER - Power Plant - Capture/Defeat Voltorb
+[ ] STATIC ENCOUNTER - Power Plant - Capture/Defeat Electrode
 [ ] HIDDEN ITEM - Power Plant - Max Elixer
 [ ] FIELD ITEM - Power Plant - TM33 (Reflect)
-[ ] STATIC BATTLE - Power Plant - Capture/Defeat Voltorb
-[ ] STATIC BATTLE - Power Plant - Capture/Defeat Voltorb
-[ ] STATIC BATTLE - Power Plant - Capture/Defeat Voltorb
+[ ] STATIC ENCOUNTER - Power Plant - Capture/Defeat Voltorb
+[ ] STATIC ENCOUNTER - Power Plant - Capture/Defeat Voltorb
+[ ] STATIC ENCOUNTER - Power Plant - Capture/Defeat Voltorb
 [ ] FIELD ITEM - Power Plant - TM25 (Thunder)
-[ ] STATIC BATTLE - Power Plant - Capture/Defeat Voltorb
+[ ] STATIC ENCOUNTER - Power Plant - Capture/Defeat Voltorb
 [ ] FIELD ITEM - Power Plant - Rare Candy
 [ ] FIELD ITEM - Power Plant - HP Up
-[ ] STATIC BATTLE - Power Plant - Capture/Defeat Electrode
+[ ] STATIC ENCOUNTER - Power Plant - Capture/Defeat Electrode
 [ ] HIDDEN ITEM - Power Plant - PP Up
-[ ] STATIC BATTLE - Power Plant - Capture/Defeat Zapdos
+[ ] STATIC ENCOUNTER - Power Plant - Capture/Defeat Zapdos
 
 [ ] FLY SPOT - Indigo Plateau - Unlock Indigo Plateau fly spot
 [ ] STORY EVENT - Indigo Plateau - Become Pokémon League Champion and finish main story
@@ -657,7 +657,7 @@
 [ ] FIELD ITEM - Cerulean Cave B1F - Max Revive
 [ ] FIELD ITEM - Cerulean Cave B1F - Ultra Ball
 [ ] HIDDEN ITEM - Cerulean Cave B1F - Ultra Ball
-[ ] STATIC BATTLE - Cerulean Cave B1F - Capture/Defeat Mewtwo
+[ ] STATIC ENCOUNTER - Cerulean Cave B1F - Capture/Defeat Mewtwo
 
 [ ] SIDE EVENT - Complete the regional Kanto Pokédex
 [ ] SIDE EVENT - Register the mythical Mew in the Pokédex
